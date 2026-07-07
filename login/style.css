@@ -1,0 +1,32 @@
+* {
+  font-family: "Poppins";
+}
+
+header .navbar .nav-item {
+  text-decoration: none;
+  margin: 0px 10px;
+
+  padding: 5px 10px;
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.navbar {
+  margin-top: 20px;
+}
+
+.input-form {
+  margin-top: 20px;
+  margin-left: 10px;
+
+}
+
+.input {
+  display: flex;
+  padding: 5px 15px;
+  margin: 10px 10px;
+}
+
+.input-label {
+  margin: 0px 10px;
+}
